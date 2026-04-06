@@ -1,0 +1,136 @@
+.portal-header {
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box; 
+    background: linear-gradient(130deg, rgba(36, 85, 163, 1) 23%, rgba(52, 151, 219, 1) 52%, rgba(52, 142, 219, 1) 58%, rgba(52, 131, 219, 1) 65%, rgba(40, 116, 166, 1) 74%);
+    color: #f8fafc;
+    font-family: 'times new roman', serif, sans-serif, cursive;
+    z-index:1000;
+}
+
+.logo-section {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo-accent {
+    margin-right: 10px;;
+    color: #5be1f3; 
+}
+
+.nav-links {
+    display: flex;
+    margin:0 auto;
+    gap:30px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.nav-item {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.nav-item button{
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+.nav-item button:hover{ 
+    border-color: #132696;
+    background-color: #132696;
+    border-radius: 10px;
+    color: #ffffff;
+    padding: 5px 10px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #1e293b;
+    padding: 5px 15px;
+    border-radius: 50px;
+    border: 1px solid #334155;
+    flex-shrink: 0;
+}
+
+.user-id {
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.avatar-circle {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #38bdf8, #818cf8);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+.dropdown-menu{
+    position: absolute;
+    top: 70px;
+    left: 0;
+
+    width: 100%;
+
+    background: white;
+    color: black;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 30px 40px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    z-index: 999;
+
+    animation: dropdown 0.25s ease forwards;
+}
+.column {
+    min-width: 200px;
+    flex: 1;
+}
+.column h4 {
+    margin-bottom: 12px;
+    color: #2a5ea8;
+}
+.column p {
+    margin: 8px 0;
+    padding-left: 5px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.column p:hover {
+    color: #ffffff;
+    background: rgb(103, 176, 239);
+}
+@keyframes dropdown {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,63 @@
+.dashboard-container {
+    margin-top: 100px;
+    padding: 2rem;
+    background-color: #f8f9fa;
+    min-height:50vh; 
+}
+
+.stats-grid {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap:90px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: center;
+    width:200px;
+    height:fit-content;
+}
+
+.content-grid {
+    margin-top: 80px;
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.large-card {flex:2; }
+.small-card {flex:1;}
+.schedule-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.schedule-list li {
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.view-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #243b55;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
